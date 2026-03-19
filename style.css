@@ -1,0 +1,117 @@
+/* Acceuil */
+body {
+  font-family: 'Poppins', sans-serif;
+  padding-top: 70px;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('images/hero.jpg') center/cover no-repeat;
+  height: 100vh;
+}
+
+.cta-section {
+  background-color: #0d6efd;
+  color: white;
+}
+
+footer {
+  background-color: #212529;
+  color: white;
+  padding: 30px 0;
+}
+
+/* Formation */
+body {
+  font-family: 'Poppins', sans-serif;
+  padding-top: 70px;
+  background-color: #f8f9fa;
+}
+
+#buttona{
+background-color: #9d0dfd;
+}
+
+#buttonax{
+  background:url(Images/Screenshot\ 2026-03-02\ 092533.png) ;
+  
+}
+
+#couleurA{
+  background:url(Images/download.gif) ;
+}
+
+#dark{
+
+background-color: black;
+}
+
+#textblanc{
+
+  color: #f8f9fa;
+}
+
+#buttonableu{
+  background-color: #0d6efd;
+}
+
+
+
+
+/* HERO */
+.formations-hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('images/hero.jpg') center/cover no-repeat;
+  color: white;
+  padding: 100px 0;
+}
+
+/* Cards */
+.formation-card {
+  transition: 0.3s ease-in-out;
+}
+
+.formation-card:hover {
+  transform: translateY(-8px);
+}
+
+/* CTA */
+.cta-section {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.cta-section .btn {
+  background-color: white;
+  color: #0d6efd;
+  font-weight: bold;
+}
+
+
+footer {
+  background-color: #212529;
+  color: white;
+  padding: 30px 0;
+}
+
+
+.carousel img {
+  height: 400px;
+  object-fit: cover;
+}
+
+
+/* Contact */
+body {
+  font-family: 'Poppins', sans-serif;
+  padding-top: 70px;
+  background-color: #f8f9fa;
+}
+
+footer {
+  background-color: #212529;
+  color: white;
+  padding: 30px 0;
+}
+
+
